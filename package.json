@@ -1,0 +1,14 @@
+{
+  "name": "module-federation-native-layer-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@module-federation/managers": "2.9.5",
+    "@module-federation/sdk": "2.9.5",
+    "esbuild": "0.28.1",
+    "webpack": "5.113.0"
+  }
+}
